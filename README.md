@@ -2,13 +2,13 @@
 
 Dual N-Back brain training game built with React and Cloudflare Pages.
 
-Match the current stimulus against the one shown N steps back — visual, audio, or both. Stats and history track your progress.
+Match the current stimulus against the one shown N steps back: visual, audio, or both. Stats and history track your progress.
 
 ## Stack
 
 - React 18 + Vite
 - Express (local dev server)
-- Cloudflare Pages / Workers (`functions/api/tts.js` — Google TTS proxy for voice cues)
+- Cloudflare Pages / Workers (`functions/api/tts.js`: Google TTS proxy for voice cues)
 
 ## Getting Started
 
